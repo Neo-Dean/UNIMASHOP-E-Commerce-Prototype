@@ -92,23 +92,23 @@ Hand-drawn wireframes were used to plan the layout of each page before moving in
 
 ### Homepage
 
-<img src="assets/home.png" alt="Homepage" width="700">
+<img src="assets/home.jpeg" alt="Homepage" width="700">
 
 ### Homepage Footer
 
-<img src="assets/home-footer.png" alt="Homepage Footer" width="700">
+<img src="assets/home-footer.jpeg" alt="Homepage Footer" width="700">
 
 ### Shopping Cart
 
-<img src="assets/cart.png" alt="Shopping Cart" width="700">
+<img src="assets/cart.jpeg" alt="Shopping Cart" width="700">
 
 ### Edit Profile
 
-<img src="assets/edit-profile.png" alt="Edit Profile" width="700">
+<img src="assets/edit-profile.v" alt="Edit Profile" width="700">
 
 ### About Us (Our Story)
 
-<img src="assets/about.png" alt="About Us Page" width="700">
+<img src="assets/about.jpeg" alt="About Us Page" width="700">
 
 ---
 
